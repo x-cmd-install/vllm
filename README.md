@@ -14,15 +14,15 @@ x install vllm
 
 ## Code insight
 
-Total: **2,687,083** lines of code across **8533** files in the top 5 languages.
+Total: **2,692,106** lines of code across **8539** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 2,155,945 | 127,859 | 301,838 | 6767 |
+| Python | 2,160,852 | 127,956 | 302,325 | 6773 |
 | Json | 176,674 | 0 | 4 | 732 |
-| Rust | 172,924 | 4,413 | 18,036 | 452 |
-| Cuda | 57,010 | 7,154 | 5,990 | 147 |
-| Yaml | 53,205 | 3,561 | 5,397 | 435 |
+| Rust | 172,896 | 4,411 | 18,030 | 452 |
+| Cuda | 57,012 | 7,156 | 5,990 | 147 |
+| Yaml | 53,347 | 3,588 | 5,411 | 435 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,687,083** lines of code across **8533** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.34.0` (2026-11-16)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 97,791 · **Forks**: 25,433 · **Open issues**: 20,305 · **Contributors**: 4,144
+- **Stars**: 97,867 · **Forks**: 25,481 · **Open issues**: 20,330 · **Contributors**: 4,150
 
 ## Totals (cumulative)
 
-- **Releases**: 110 · **Merged PRs**: 26416 · **Open PRs**: 8260 · **Closed issues**: 17249 · **Open issues**: 3056 · **Commits**: 26466
+- **Releases**: 110 · **Merged PRs**: 26445 · **Open PRs**: 8336 · **Closed issues**: 17256 · **Open issues**: 3074 · **Commits**: 26495
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 1598 | 2725 | 164 | 692 | 4428 |
-| last60d | 2026-09-30 | 4 | 3576 | 4461 | 449 | 1226 | 9615 |
-| 90d | 2026-08-31 | 6 | 5292 | 5725 | 754 | 1797 | 13009 |
-| last180d | 2026-06-02 | 15 | 8909 | 7640 | 1812 | 2697 | 18858 |
-| 360d | 2025-12-04 | 32 | 14318 | 8216 | 4997 | 2982 | 26010 |
-| last720d | 2024-12-09 | 67 | 22696 | 8258 | 11747 | 3045 | 22758 |
+| 30d | 2026-10-31 | 2 | 1600 | 2762 | 163 | 710 | 4500 |
+| last60d | 2026-10-01 | 4 | 3534 | 4493 | 436 | 1236 | 9687 |
+| 90d | 2026-09-01 | 6 | 5253 | 5762 | 735 | 1788 | 13081 |
+| last180d | 2026-06-03 | 15 | 8899 | 7705 | 1805 | 2716 | 18930 |
+| 360d | 2025-12-05 | 32 | 14315 | 8292 | 4981 | 2999 | 26082 |
+| last720d | 2024-12-10 | 67 | 22712 | 8334 | 11736 | 3063 | 22770 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for vllm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:32:02Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:22:33Z._
