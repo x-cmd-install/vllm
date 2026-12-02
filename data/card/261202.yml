@@ -1,0 +1,220 @@
+about:
+  description: "A high-throughput and memory-efficient inference and serving engine for LLMs"
+  license: Apache-2.0
+  homepage: https://vllm.ai
+  head: 631cab7
+  archived: false
+  latestVersion: "v0.34.0"
+  latestRelease: "v0.34.0"
+  latestPrerelease: "v0.10.1rc1"
+  collectedAt: 2026-12-02T21:54:34Z
+timeline:
+  created: 2023-02-09
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-16
+  lastRelease: 2026-11-16
+  lastPrerelease: 2025-08-17
+popularity:
+  star: 98055
+  watcher: 612
+  fork: 25626
+  release: 110
+  contributor: 4189
+  pullRequest: 50038
+  issue: 20444
+language:
+  Python: 95387148
+  Rust: 8007054
+  Cuda: 4229027
+  C++: 2751050
+  Shell: 654064
+  HIP: 203049
+  CMake: 179852
+  Dockerfile: 67344
+  Jinja: 30642
+  C: 14704
+  HCL: 11682
+totalBytes: 111535616
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 2
+    mergedPR: 1659
+    openPR: 2955
+    closedIssue: 161
+    openIssue: 766
+    commit: 4995
+  last60d:
+    since: 2026-10-03
+    release: 4
+    mergedPR: 3655
+    openPR: 4699
+    closedIssue: 442
+    openIssue: 1306
+    commit: 10182
+  last90d:
+    since: 2026-09-03
+    release: 6
+    mergedPR: 5293
+    openPR: 5912
+    closedIssue: 739
+    openIssue: 1828
+    commit: 13576
+  last180d:
+    since: 2026-06-05
+    release: 15
+    mergedPR: 8994
+    openPR: 7877
+    closedIssue: 1812
+    openIssue: 2792
+    commit: 19425
+  last360d:
+    since: 2025-12-07
+    release: 32
+    mergedPR: 14477
+    openPR: 8496
+    closedIssue: 5001
+    openIssue: 3081
+    commit: 26577
+  last720d:
+    since: 2024-12-12
+    release: 67
+    mergedPR: 22873
+    openPR: 8538
+    closedIssue: 11740
+    openIssue: 3143
+    commit: 22926
+total:
+  release: 110
+  mergedPR: 26639
+  openPR: 8540
+  closedIssue: 17290
+  openIssue: 3154
+  commit: 26689
+---
+path: /home/runner/.x-repo/github.com/vllm-project/vllm
+collectedAt: 2026-12-02T21:55:10Z
+loc:
+  Python:
+    code: 2176414
+    comments: 128744
+    blanks: 304369
+    files: 6794
+  Json:
+    code: 182355
+    comments: 0
+    blanks: 4
+    files: 741
+  Rust:
+    code: 181572
+    comments: 4667
+    blanks: 18595
+    files: 470
+  Cuda:
+    code: 57012
+    comments: 7160
+    blanks: 5990
+    files: 147
+  Yaml:
+    code: 53988
+    comments: 3618
+    blanks: 5474
+    files: 437
+  Cpp:
+    code: 26227
+    comments: 2643
+    blanks: 3283
+    files: 58
+  CppHeader:
+    code: 17320
+    comments: 1874
+    blanks: 3152
+    files: 49
+  CHeader:
+    code: 11358
+    comments: 1188
+    blanks: 1364
+    files: 51
+  Sh:
+    code: 6115
+    comments: 1317
+    blanks: 1161
+    files: 57
+  CMake:
+    code: 3151
+    comments: 801
+    blanks: 411
+    files: 12
+  Svg:
+    code: 3059
+    comments: 0
+    blanks: 22
+    files: 7
+  Toml:
+    code: 1083
+    comments: 53
+    blanks: 113
+    files: 27
+  Dockerfile:
+    code: 844
+    comments: 392
+    blanks: 158
+    files: 1
+  Bitbake:
+    code: 720
+    comments: 20
+    blanks: 2
+    files: 1
+  Protobuf:
+    code: 515
+    comments: 203
+    blanks: 129
+    files: 3
+  Autoconf:
+    code: 273
+    comments: 59
+    blanks: 34
+    files: 9
+  Hcl:
+    code: 259
+    comments: 31
+    blanks: 27
+    files: 3
+  Css:
+    code: 161
+    comments: 11
+    blanks: 23
+    files: 2
+  Pan:
+    code: 156
+    comments: 0
+    blanks: 16
+    files: 1
+  JavaScript:
+    code: 103
+    comments: 25
+    blanks: 15
+    files: 6
+  Html:
+    code: 64
+    comments: 3
+    blanks: 2
+    files: 4
+  Markdown:
+    code: 0
+    comments: 31181
+    blanks: 13321
+    files: 337
+  Text:
+    code: 0
+    comments: 46097
+    blanks: 547
+    files: 156
+total:
+  code: 2737744
+  comments: 243818
+  blanks: 360910
+  files: 9373
+---
+
+---
