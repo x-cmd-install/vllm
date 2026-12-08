@@ -14,15 +14,15 @@ x install vllm
 
 ## 代码洞察
 
-合计: **2,792,490** 行代码（覆盖前 5 种语言、共 **8780** 个文件）。
+合计: **2,844,396** 行代码（覆盖前 5 种语言、共 **8863** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 2,234,493 | 131,063 | 310,328 | 6958 |
-| Rust | 187,652 | 4,815 | 19,066 | 483 |
-| Json | 184,484 | 0 | 4 | 746 |
-| Cuda | 57,545 | 7,261 | 6,025 | 154 |
-| Yaml | 55,201 | 3,643 | 5,518 | 439 |
+| Python | 2,264,599 | 132,144 | 313,529 | 7021 |
+| Json | 200,853 | 0 | 4 | 750 |
+| Rust | 191,756 | 4,942 | 19,351 | 491 |
+| Cuda | 57,557 | 7,265 | 6,025 | 154 |
+| Yaml | 55,438 | 3,667 | 5,567 | 447 |
 
 ## 源代码
 
@@ -32,40 +32,40 @@ x install vllm
 
 ## 发布
 
-- **最新版本**: `v0.34.0` (2026-11-16)
-- **最近提交**: 2026-12-06
+- **最新版本**: `v0.35.0` (2026-12-08)
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 98,286 · **Fork**: 25,781 · **开放 issue**: 20,547 · **贡献者**: 4,229
+- **Star**: 98,470 · **Fork**: 25,887 · **开放 issue**: 20,643 · **贡献者**: 4,252
 
 ## 累计统计
 
-- **发布数**: 110 · **已合并 PR**: 26898 · **开放 PR**: 8732 · **已关闭 issue**: 17383 · **开放 issue**: 3164 · **提交数**: 26948
+- **发布数**: 111 · **已合并 PR**: 27089 · **开放 PR**: 8937 · **已关闭 issue**: 17438 · **开放 issue**: 3205 · **提交数**: 27139
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 1530 | 2946 | 137 | 758 | 4426 |
-| last60d | 2026-10-07 | 3 | 3679 | 4803 | 403 | 1336 | 9984 |
-| 90d | 2026-09-07 | 6 | 5393 | 6048 | 722 | 1820 | 13662 |
-| last180d | 2026-06-09 | 14 | 9134 | 8039 | 1844 | 2793 | 19700 |
-| 360d | 2025-12-11 | 32 | 14598 | 8684 | 5022 | 3091 | 26968 |
-| last720d | 2024-12-16 | 67 | 23094 | 8730 | 11799 | 3153 | 23133 |
+| 30d | 2026-11-08 | 2 | 1614 | 3160 | 136 | 803 | 4921 |
+| last60d | 2026-10-09 | 4 | 3711 | 4919 | 396 | 1372 | 10479 |
+| 90d | 2026-09-09 | 7 | 5448 | 6177 | 729 | 1864 | 14157 |
+| last180d | 2026-06-11 | 15 | 9220 | 8254 | 1833 | 2854 | 20195 |
+| 360d | 2025-12-13 | 33 | 14742 | 8895 | 5049 | 3137 | 27463 |
+| last720d | 2024-12-18 | 67 | 23259 | 8935 | 11828 | 3194 | 23303 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [vllm-0.34.0+cpu-cp38-abi3-macosx_11_0_arm64.whl](https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0+cpu-cp38-abi3-macosx_11_0_arm64.whl) | 32.7 MiB | `native/darwin/arm64` |
-| [vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl](https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl) | 74.9 MiB | `native/linux/arm64` |
-| [vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl](https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl) | 156.3 MiB | `native/linux/x64` |
-| [vllm-0.34.0+xpu-cp38-abi3-manylinux_2_34_x86_64.whl](https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0+xpu-cp38-abi3-manylinux_2_34_x86_64.whl) | 36.3 MiB | `native/linux/x64` |
-| [vllm-0.34.0-cp38-abi3-manylinux_2_28_aarch64.whl](https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0-cp38-abi3-manylinux_2_28_aarch64.whl) | 227.9 MiB | `native/linux/arm64` |
-| [vllm-0.34.0-cp38-abi3-manylinux_2_28_x86_64.whl](https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0-cp38-abi3-manylinux_2_28_x86_64.whl) | 228.0 MiB | `native/linux/x64` |
-| [vllm-0.34.0.tar.gz](https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0.tar.gz) | 48.5 MiB | `native/unknown` |
+| [vllm-0.35.0+cpu-cp38-abi3-macosx_11_0_arm64.whl](https://github.com/vllm-project/vllm/releases/download/v0.35.0/vllm-0.35.0+cpu-cp38-abi3-macosx_11_0_arm64.whl) | 35.9 MiB | `native/darwin/arm64` |
+| [vllm-0.35.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl](https://github.com/vllm-project/vllm/releases/download/v0.35.0/vllm-0.35.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl) | 79.0 MiB | `native/linux/arm64` |
+| [vllm-0.35.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl](https://github.com/vllm-project/vllm/releases/download/v0.35.0/vllm-0.35.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl) | 159.6 MiB | `native/linux/x64` |
+| [vllm-0.35.0+xpu-cp38-abi3-manylinux_2_34_x86_64.whl](https://github.com/vllm-project/vllm/releases/download/v0.35.0/vllm-0.35.0+xpu-cp38-abi3-manylinux_2_34_x86_64.whl) | 39.7 MiB | `native/linux/x64` |
+| [vllm-0.35.0-cp38-abi3-manylinux_2_28_aarch64.whl](https://github.com/vllm-project/vllm/releases/download/v0.35.0/vllm-0.35.0-cp38-abi3-manylinux_2_28_aarch64.whl) | 205.6 MiB | `native/linux/arm64` |
+| [vllm-0.35.0-cp38-abi3-manylinux_2_28_x86_64.whl](https://github.com/vllm-project/vllm/releases/download/v0.35.0/vllm-0.35.0-cp38-abi3-manylinux_2_28_x86_64.whl) | 204.9 MiB | `native/linux/x64` |
+| [vllm-0.35.0.tar.gz](https://github.com/vllm-project/vllm/releases/download/v0.35.0/vllm-0.35.0.tar.gz) | 52.4 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ vllm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:34:20Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:39:09Z._
